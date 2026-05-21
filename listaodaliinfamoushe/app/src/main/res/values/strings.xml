@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">listaodaliinfamoushe</string>
+    <string-array name="todos">
+        <item>zakupy</item>
+        <item>zrob</item>
+        <item>weekend</item>
+    </string-array>
+</resources>
